@@ -3415,6 +3415,50 @@
    "ig_media_id": "18148570429581389",
    "kind": "sake",
    "name": "Glorious Mt. Fuji Exotic Heaven Junmai Daiginjo Aiyama"
+  },
+  "2EFAE6BE-C849-485E-BCA8-A099BFE5AF9E": {
+   "status": "skipped_already_on_ig",
+   "phash": "a59fc9609b7996cf35902527ecec8f39784b19d2c216663148e71c8bf4b2833e",
+   "match": "18113814706354928",
+   "distance": 46
+  },
+  "658087C6-F7FE-4C19-A0E3-0E7D382AD04F": {
+   "status": "disqualified",
+   "phash": "bb6ddd442da2d2a3291994ac4a56b5e16ad48d7e5695294a46acbb5c53bb2c51",
+   "reason": "no alcohol bottle present"
+  },
+  "47F09061-F293-4872-A995-66BC4FC30482": {
+   "status": "disqualified",
+   "phash": "b3c90d3cff2e82db572f6a531f33b0b081e158a5a077abe51e14a1ed898c92cc",
+   "reason": "no hand holding the bottle"
+  },
+  "8A2917A1-BEED-46B2-9DFF-6619DD906C83": {
+   "status": "disqualified",
+   "phash": "c2c52a5607523f7e7dc99c10e039d06384bdfb6317712b86ba15650ed46ee738",
+   "reason": "tilt 1 deg, need ~45"
+  },
+  "B6962DC0-0A12-42D5-90BE-3A5027F14629": {
+   "status": "skipped_already_on_ig",
+   "phash": "87f0c8071be1e7ff3c0321f8cf4b08c362f61e84c0fd1ca767a0283f8fc89673",
+   "match": "18108233354623953",
+   "distance": 0
+  },
+  "8958E4E1-5C10-4BD5-AAB7-A488F063AE3D": {
+   "status": "disqualified",
+   "phash": "9f1ec76fc2e4509a68525ca1297517ec8d75c40b15d830d658e9e175ea22e37b",
+   "reason": "multiple bottles on shelves, no hand holding a single bottle"
+  },
+  "C4860B86-8812-4768-A798-6A06787827C9": {
+   "status": "disqualified",
+   "phash": "9b5212d060b7e3257e0b4c762d42ec6f59fc27e0e14185ca818fbfcfa915aacc",
+   "reason": "The bottle is wrapped in paper inside a box and is not being held by a hand."
+  },
+  "3EF2F978-2062-4EDA-A20C-F427D701AAA5": {
+   "status": "posted",
+   "phash": "eb48d522b3ecc9690c33739294dc9c81632d79230fd8f0de16c3f1392f8dece0",
+   "ig_media_id": "18060407531802515",
+   "kind": "sake",
+   "name": "Shichida Valentine Bottle"
   }
  },
  "token_refreshed_at": 1794502727,
