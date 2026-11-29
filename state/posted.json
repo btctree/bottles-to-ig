@@ -3459,6 +3459,112 @@
    "ig_media_id": "18060407531802515",
    "kind": "sake",
    "name": "Shichida Valentine Bottle"
+  },
+  "E42DC13E-D1CB-4A1B-BC5F-3F1BB26CB8F0": {
+   "status": "disqualified",
+   "phash": "e1a6e9659e6966869e5999b21a066619198666397996d663675999e6671991e6",
+   "reason": "no hand holding the bottle"
+  },
+  "2D30B8FC-7DF1-44C2-B976-7D97C303149C": {
+   "status": "disqualified",
+   "phash": "83cf03b65c745c8d26b965d2d126b0b66b2ba7019795857e78dbcc25b1d86cc8",
+   "reason": "the bottle is standing on a counter and is not being held by a hand"
+  },
+  "56E1AA5E-136F-4BE1-9ADA-1ADE5F51F3EC": {
+   "status": "skipped_already_on_ig",
+   "phash": "dff0f25f1800c3f7380567793cc7e1968ce43f09c06b3dcac70338eec71a3c42",
+   "match": "18014455174678722",
+   "distance": 4
+  },
+  "0DDF2345-2F25-4BBF-ABCB-4280E4B8EC47": {
+   "status": "disqualified",
+   "phash": "95af60f86ad563b168b165d460a22595344ea5a5b11a96a59e6697b3da328f67",
+   "reason": "back label"
+  },
+  "59937A3E-B984-48DA-93AC-1F77094BA1B7": {
+   "status": "skipped_already_on_ig",
+   "phash": "b407c207e6c231d19910c7763710add28cfef3810719d8ec1feee231099efdbc",
+   "match": "18162739384243424",
+   "distance": 42
+  },
+  "65F98E7D-C277-4179-B8B4-79E731F3011A": {
+   "status": "disqualified",
+   "phash": "d9333593256cea6e2fc17d007230497c623f5b83952f64e9df0a0098ee0f76e6",
+   "reason": "screenshot, multiple bottles, no hand holding the bottle"
+  },
+  "F399B464-0211-4A0D-BBEF-9526B0DD956B": {
+   "status": "disqualified",
+   "phash": "f03e703f78587c7edd28dfc0008e8a8082d7740e3177550d75cb0bf3dea0d3d8",
+   "reason": "no hand holding the bottle"
+  },
+  "DC2B3C5A-9541-4095-80E9-08818B94B6CE": {
+   "status": "disqualified",
+   "phash": "ffec0e049f02d7a2e3119dce621e76c1c9efe6613daf6ced463191348b10a262",
+   "reason": "no hand holding the bottle"
+  },
+  "89A3AC6E-8B89-4D55-A348-898E5DF83E8C": {
+   "status": "skipped_already_on_ig",
+   "phash": "aa4bc0809e6d32dbe11219fee6402cdb99b2b9a4e60d3e69d9cb189be39e3e30",
+   "match": "17849300891805375",
+   "distance": 2
+  },
+  "BC096DF7-550C-4791-AF7F-A6AD64627163": {
+   "status": "skipped_already_on_ig",
+   "phash": "ed88490f8ec081b8333f0fe0c44f3f32f1bc1e87e669391ac9933c6ee60498f7",
+   "match": "18061499722354607",
+   "distance": 58
+  },
+  "D357FC69-FA8E-4C6E-B143-854CD7B25AD5": {
+   "status": "disqualified",
+   "phash": "d45a4ab90cccb96af98d618d6568419897956f1a96396d79b2679ca712e327c1",
+   "reason": "tilt 3 deg, need ~45"
+  },
+  "992596C5-34F6-47A9-938D-45B47772919F": {
+   "status": "disqualified",
+   "phash": "c29213f33b23c700e7f8442d6e2027fd8c83d094f6b64f9122025b6ddbc9f6f6",
+   "reason": "no hand holding the bottle"
+  },
+  "AAA31FAB-1610-4AD4-9AAB-6910D2EFFEA3": {
+   "status": "disqualified",
+   "phash": "97a007f278173a81685f57a1285e9f0065ea97d4e52897d785a9da56c7a5581f",
+   "reason": "back label"
+  },
+  "8A810FE4-06F9-49D2-A5C7-1E4B16A2F251": {
+   "status": "disqualified",
+   "phash": "92539091babe955f26ed3649cf2061f2d8b3d24d61ed2d625996f8f6253a9980",
+   "reason": "multiple bottles are shown standing on a table instead of exactly one bottle being held by a hand"
+  },
+  "48892718-F762-479E-A382-F7B3068906E2": {
+   "status": "skipped_same_shot",
+   "phash": "eaa089c3858758be61d75d1ea35c9c3a871c79eb961ed6e5291c31c3967c48e1",
+   "match": "70EC4B99-85E2-4F76-A5F7-A261E6EE7F2D",
+   "distance": 0
+  },
+  "A3925DEC-7DBD-4BC3-84D8-07977C916E73": {
+   "status": "disqualified",
+   "phash": "9685ca508b5251aa8b5aa3cb5eaba1a72a5ab2e54d4bc59b9a5661ad1cdba596",
+   "reason": "no hand holding the bottle; back label with technical information (ingredients, alcohol %, barcode)"
+  },
+  "6C10AC73-8AB9-45D7-84DC-32F8CEEA767D": {
+   "status": "disqualified",
+   "phash": "8ff8b3d26b1fc2d28d979851b0b7b72c8441e4971ef8f1835b144f71e0070fc8",
+   "reason": "no visible label to identify the drink"
+  },
+  "9462D57F-4015-43A2-853B-8ABDAFA4CB6A": {
+   "status": "disqualified",
+   "phash": "8a5227a96839275a6c69d25665e1969661a59f87e1879d2fc1c6186f79c66969",
+   "reason": "back label"
+  },
+  "94CA6091-6ADD-4B6B-BC35-40C156C52EA7": {
+   "status": "disqualified",
+   "phash": "f2d024100f07f60fda3ce0fc82f3a3f1f9613c2cfc340e34bc3c8fc3eb430ee2",
+   "reason": "no hand holding the bottle"
+  },
+  "C3512CDA-2665-4753-A214-4696806E6F61": {
+   "status": "skipped_already_on_ig",
+   "phash": "f3b9ca041af9f2b13484a5bdad68a15b8946ab50c8573fd4f0371f88573b580e",
+   "match": "18147970774589482",
+   "distance": 0
   }
  },
  "token_refreshed_at": 1794502727,
