@@ -3565,6 +3565,58 @@
    "phash": "f3b9ca041af9f2b13484a5bdad68a15b8946ab50c8573fd4f0371f88573b580e",
    "match": "18147970774589482",
    "distance": 0
+  },
+  "44242AAA-1DC5-4703-9593-3939BF53FD6F": {
+   "status": "disqualified",
+   "phash": "da83752f292d83c3743992d274819c7823c33d6c9e5031b0de7d67a1991fc7ca",
+   "reason": "back label"
+  },
+  "3B7D4FF9-70D3-40C2-B653-39FAF8090281": {
+   "status": "disqualified",
+   "phash": "9e5be1c664b43b1e25867b8720b591ed354f994893c58e719b2ccc3a621fccb4",
+   "reason": "The main subject is a box rather than a bottle, and it is not being held by a hand."
+  },
+  "EDCB9623-F94F-42B0-A93F-EFF375AFD508": {
+   "status": "disqualified",
+   "phash": "c2e4b9bcf627d33194451d67071d2eacb3a5c0adc19c1c6331cec3ca1e1d9e4d",
+   "reason": "the bottle is standing on a table, not being held by a hand"
+  },
+  "AABEAE69-6C27-4B77-918A-26A72D01C88A": {
+   "status": "disqualified",
+   "phash": "f9e1f0bc0bc3dda2c8b697829a9fe6da4b1a668268be21803caec69a298a9e4f",
+   "reason": "tilt 0 deg, need ~45"
+  },
+  "52D86A2E-0679-4196-B9E0-93A7DD77F5E6": {
+   "status": "disqualified",
+   "phash": "a733f667c82619dc2599e99998ec668ce09b64d88d8cf8f3809cdf6d20b38b64",
+   "reason": "no hand holding the bottle"
+  },
+  "CBD34895-051E-40A2-919C-96BB81036DC8": {
+   "status": "disqualified",
+   "phash": "de8557ad686a9e1721f99e8360f1685e60f4695a22b63d28978165e9a643f729",
+   "reason": "back label"
+  },
+  "19DE0C4B-1C97-4C5C-895C-831BFC104245": {
+   "status": "publish_failed",
+   "phash": "f786f18e665806d33bb5076d09d9323b06c648ea8bf29b2e09792d336847cd5c",
+   "error": "400 Client Error: Bad Request for url: https://graph.instagram.com/v23.0/17841445544801941/media_publish"
+  },
+  "9264B7EB-7806-46CA-984E-C1F16652DA70": {
+   "status": "disqualified",
+   "phash": "d765de0cdba4cb64540c8fd5e1f36a4f858952b5cc89b3086d6b5db6528e2071",
+   "reason": "no hand is holding the bottle"
+  },
+  "5168164E-7F3E-484A-8885-70474C74E9CE": {
+   "status": "disqualified",
+   "phash": "bf1ff24040f689bf7228a5179d867628a01757c0b569e2fcc8dad89327499c37",
+   "reason": "multiple bottles are shown instead of one, no hand is holding them, and they are showing the back labels with barcodes and ingredient lists"
+  },
+  "5B54F8B3-BC62-4F73-BC08-8938393E4407": {
+   "status": "posted",
+   "phash": "a3ef39829d75c6cc3713c0bf0da0664f38489348e6374d9660cc766dd93b19c6",
+   "ig_media_id": "18150091561575025",
+   "kind": "wine",
+   "name": "François Labet Bourgogne Pinot Noir 2020"
   }
  },
  "token_refreshed_at": 1794502727,
