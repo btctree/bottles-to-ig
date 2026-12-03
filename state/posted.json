@@ -3624,6 +3624,40 @@
    "ig_media_id": "18134128817510180",
    "kind": "sake",
    "name": "Sharaku Junmai Ginjo Bizen Omachi"
+  },
+  "FCA869AE-1052-474B-A582-72E17D8C23F2": {
+   "status": "skipped_same_shot",
+   "phash": "96db42925cb62cbd9c1dfd3c403a9a728b52a155ba475a7742fe425c2d146d95",
+   "match": "BABFA9B4-5BA5-425C-89ED-32FDAC3063DF",
+   "distance": 0
+  },
+  "BD6229C5-0290-40C6-9D22-E32EAE08734E": {
+   "status": "skipped_already_on_ig",
+   "phash": "e3b6da493937e26d8c92b12de4690dbcf4020d7ee2da3f02627e1a1963e09c1f",
+   "match": "17926426889656374",
+   "distance": 2
+  },
+  "E6A4A03F-8867-45A0-A087-1B7E11FEF636": {
+   "status": "disqualified",
+   "phash": "9a3d682b34b232d2692132d67de333bc7cb333de69a1334a70b4934d30f6934c",
+   "reason": "the image shows the back label with legal text, alcohol percentage, and barcode instead of the front brand label"
+  },
+  "CA47E99B-620F-4BDE-B1EB-70D5CAFF574E": {
+   "status": "disqualified",
+   "phash": "daeaa645f40c1b0966e320f6db093c1c91bc66c7931118fe6667dbe1ab1c269e",
+   "reason": "multiple bottles are present and none are being held by a hand"
+  },
+  "7E46486B-570D-4DD5-AACF-946C3969F3BF": {
+   "status": "disqualified",
+   "phash": "a32dab55d221dfbd8c5820975d89887ade74258dd8f2d35789ad725a08c6a535",
+   "reason": "no hand is holding the bottle"
+  },
+  "A47A257F-E1C0-40F2-A0C2-756E85507ACD": {
+   "status": "posted",
+   "phash": "a152e8e3dd39d37732c9a692cc363d84496d4e49c3633c8f9cc8e3b63709c2e2",
+   "ig_media_id": "18116573225142488",
+   "kind": "sake",
+   "name": "Juyondai Nakadori Daiginjo Banshu Yamadanishiki"
   }
  },
  "token_refreshed_at": 1794502727,
