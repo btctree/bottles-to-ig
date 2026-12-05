@@ -3665,6 +3665,123 @@
    "ig_media_id": "18131624629878215",
    "kind": "sake",
    "name": "Masumi Nanago Junmai Daiginjo"
+  },
+  "DA13E9A1-2C5C-4619-B137-43C7FFE99BCE": {
+   "status": "disqualified",
+   "phash": "cc934f1ce399b4b148fc3cc39ca870c3212437e3c9b33be5b74a73b4dc11230f",
+   "reason": "tilt 1 deg, need ~45"
+  },
+  "F9A6C905-34E0-4349-B875-29609F68ECED": {
+   "status": "skipped_same_shot",
+   "phash": "b9888761c7d351c07c6a25d3da2d6594b4167b6fcc9933c225185a69c7f51c9b",
+   "match": "18FD7EB4-4E22-4364-9600-1574178A6816",
+   "distance": 28
+  },
+  "D3831527-6FF8-40EA-8E61-2A56986F950F": {
+   "status": "disqualified",
+   "phash": "b87ea679c784d9a493d8d299ce21cdc3c88b6d48e11d75bd82d3345cd284376a",
+   "reason": "no hand holding the bottle"
+  },
+  "4EB79790-DC77-43BD-A1E1-C05872C20708": {
+   "status": "disqualified",
+   "phash": "ffb8c179e84fff069fa384f8472c4b137a16288d9933b16dce5922cc84f88708",
+   "reason": "tilt 3 deg, need ~45"
+  },
+  "DD17DDA6-E4EA-47E9-9F4B-CE5B9A841570": {
+   "status": "skipped_already_on_ig",
+   "phash": "a7dee8119a65b27f348225becc692949395a9f58e2773ec5c89d5a1343b03c26",
+   "match": "18320268205109800",
+   "distance": 46
+  },
+  "1FF64481-2800-4EF8-878A-00597B7A7B92": {
+   "status": "disqualified",
+   "phash": "f85255ea1e81e01561521ea53c2a81d5f17f1e68670b99ddc63469c2ceb7632f",
+   "reason": "back label showing ingredients and legal text"
+  },
+  "261A5DF5-8C27-4013-BF7F-3E58DFCADA8E": {
+   "status": "disqualified",
+   "phash": "950057fa6a179b05697f5a0662351a5735f86b0bb5e46b7c94a53d6a8793a168",
+   "reason": "back label"
+  },
+  "DB74AE1B-3AD8-4ED5-BE1E-8765963A39DB": {
+   "status": "disqualified",
+   "phash": "f82bf1bbe6402624a3f44cb2e9f99a3061e19a0d91f85a7962437a6765da98cd",
+   "reason": "the visible label is the back label showing ingredients, alcohol percentage, and technical information"
+  },
+  "52D00AB6-0FDA-4591-BB30-3CFA55412E4F": {
+   "status": "disqualified",
+   "phash": "df1b631a8785a96aa2f710832943be7ae934293c5ac612da4339e987edc29acb",
+   "reason": "no hand holding the bottle"
+  },
+  "EC585F85-05D9-4E22-B7AD-36ED15487704": {
+   "status": "skipped_same_shot",
+   "phash": "9f75b5d6288ab55772a28a28e4c6da21319bf1ce6a6635d3cf390a229dd9688c",
+   "match": "C80B193B-1CEA-4F9C-9764-18164C059E52",
+   "distance": 0
+  },
+  "9FF0FC8B-5FCA-4666-BD24-2D69F95D1D6F": {
+   "status": "disqualified",
+   "phash": "bc382a3c63c7f9719e5c959f9d25660a68eada02b686dea3b68b0183037a239f",
+   "reason": "no hand is holding the bottle, and the visible label is the back label containing ingredients and legal information"
+  },
+  "9F783A4C-E4AC-4609-80AA-FEA3EBF7135E": {
+   "status": "disqualified",
+   "phash": "83b2c99759f74f5367fa669cb85c98598050201138011c739e5b3e1c3e9e3edf",
+   "reason": "The main subject is a glass of wine rather than a bottle, and there is no hand holding a bottle."
+  },
+  "C0A1D99D-E359-4096-A7D5-58F2B3700CE3": {
+   "status": "disqualified",
+   "phash": "f00874b46795b4abcd161768cf1a6ad5d44a6bd2962d69d29abda50e98f46f08",
+   "reason": "back label (contains ingredients, alcohol %, barcode, etc.)"
+  },
+  "0EE0845B-D162-49C6-A899-04E64979FBD6": {
+   "status": "disqualified",
+   "phash": "a296d3671d6936925a971e9dde8f60e329f3e24e4a1d8de2964a69c827649619",
+   "reason": "no hand is holding the bottle"
+  },
+  "D638220D-A266-4E43-A5BD-DB2784AC3AF2": {
+   "status": "disqualified",
+   "phash": "dc87d59d5c9f099b751989f33349674f666c2afcca6062500ae67764d5e23520",
+   "reason": "no alcohol bottle present as the main subject"
+  },
+  "524D7878-47C1-4A74-B106-E21A7392D57B": {
+   "status": "disqualified",
+   "phash": "912aee036a7579886ae4f4476ed49423e9cc93abfc999372f4194be4640b4a75",
+   "reason": "The image shows a box rather than an alcohol bottle, and it is not being held by a hand."
+  },
+  "739BB1E3-664D-4864-B76D-D01308A53C51": {
+   "status": "skipped_same_shot",
+   "phash": "b9888f61c7c719e86c7a8787da2c25d29a6d6b6c84997766c82d9b66a492396c",
+   "match": "3C25E769-58C0-4BDE-84C1-76A83863F6F5",
+   "distance": 0
+  },
+  "A0F9E393-C43F-458F-A462-78899BBC8566": {
+   "status": "disqualified",
+   "phash": "a27ff117cc904e80f3ce0c7af9302cc782af9c7c73e3278b8f3972c08d30c6cc",
+   "reason": "no hand holding the bottle"
+  },
+  "8A9C4722-0DC0-42DF-A324-773749C061D4": {
+   "status": "disqualified",
+   "phash": "9afd1b283f40dab59100db50703b2f02d2bf3d01c0fc6d4acbd734039e4cf6bd",
+   "reason": "the visible label is a back label containing ingredients, alcohol percentage, and legal text"
+  },
+  "07090D32-DBCE-4E7B-8D28-5E44E649C685": {
+   "status": "skipped_already_on_ig",
+   "phash": "afa5e0249a5b165bf0821dbc64c4e54c386b9b9ad99270ed261972e26daccd3b",
+   "match": "18016866592948143",
+   "distance": 38
+  },
+  "829CD557-99F2-425E-B501-3001B0D434CA": {
+   "status": "disqualified",
+   "phash": "815fa3817ea8d6b6b480a5c1d0a1db88d4a67673c1afc54cdf68d2597d7458a6",
+   "reason": "The image shows multiple bottles in a display case rather than exactly one bottle being held by a hand."
+  },
+  "3F5533E4-D258-4AAE-8A7F-EFE582D3F171": {
+   "status": "posted",
+   "phash": "9ead7f5e98a5632934b9b1968f700c4f69806b39d4c496d5d0370da865af2f22",
+   "ig_media_id": "18139154371673659",
+   "kind": "sake",
+   "name": "Glorious Mt. Fuji Exotic Heaven Love Mountain Junmai Daiginjo"
   }
  },
  "token_refreshed_at": 1794502727,
