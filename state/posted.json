@@ -3782,6 +3782,69 @@
    "ig_media_id": "18139154371673659",
    "kind": "sake",
    "name": "Glorious Mt. Fuji Exotic Heaven Love Mountain Junmai Daiginjo"
+  },
+  "53611183-886D-4A7C-AEE4-01D0B55AC951": {
+   "status": "skipped_same_shot",
+   "phash": "ba5ae16b65af9eb4672933878695614f9eb461d39a70612f616567bc84909694",
+   "match": "0D461361-AED2-4305-A35B-E8DD894F5C59",
+   "distance": 0
+  },
+  "C20DAA5C-6F6A-4C0F-8CAC-58D1AB91E75A": {
+   "status": "skipped_already_on_ig",
+   "phash": "a799c0679b2416fd72820778c9e76f28e07f3bc8c61a3c6663993887c63c9b61",
+   "match": "18053010424788396",
+   "distance": 46
+  },
+  "16827284-0218-41BC-88F8-F4DD25F63F69": {
+   "status": "skipped_same_shot",
+   "phash": "b92fec0f213c39b074f0c0a466fb92d2e4d086c2e4db9d996cf03d3965b131b9",
+   "match": "CD4C5972-3697-4AD3-809A-330A35765186",
+   "distance": 0
+  },
+  "80DB42D1-6FF3-4E77-9A90-6EA0F46F4D85": {
+   "status": "skipped_already_on_ig",
+   "phash": "c1b636016cdbe45419949367f4d3072e19cc7c91c63b99ef6c60633ec2f19e64",
+   "match": "18125268946733850",
+   "distance": 0
+  },
+  "CF2CA7CA-8A1D-4784-BF40-92AD0D3F6635": {
+   "status": "disqualified",
+   "phash": "a3ff780f8df0f80681ff89066e9e0fc8fc0183f0f80187c0f00781f4811f77ff",
+   "reason": "no bottle present"
+  },
+  "67E3BE3B-F835-4340-8BBE-73DE2C7D93DA": {
+   "status": "disqualified",
+   "phash": "8bb509ad38020936693f9320303fcda4b25b9bd39696cd6dc35b6d32927b3497",
+   "reason": "back label (shows ingredients 原材料名 and alcohol %)"
+  },
+  "48C4F651-708C-4B7F-83A3-58F5D07633F5": {
+   "status": "skipped_already_on_ig",
+   "phash": "ba9bca811aa4b2b6a589a52ba56ebd40095e6f1b6256127cd6a764ec74ba53b2",
+   "match": "18098478218370302",
+   "distance": 36
+  },
+  "9CD398E5-9AD9-472C-96B8-E9CAA2016EC4": {
+   "status": "skipped_same_shot",
+   "phash": "fbbfea0518c9f3fda40031bfed602d4ae15e3b44c21118b737a450af47ba7222",
+   "match": "B7530667-EF5E-457B-BA98-3A7BD2E38DCE",
+   "distance": 0
+  },
+  "1E815C08-FCB7-48A5-AB53-88DEEDCB26D5": {
+   "status": "disqualified",
+   "phash": "bd6bf9a47036d7f321b487b365b4643374839a5f83cb9b4926423ca4664961c6",
+   "reason": "The visible label is the back label, showing legal text, barcode, and alcohol percentage."
+  },
+  "2C74EF99-8708-4527-930B-AA6608367BBC": {
+   "status": "disqualified",
+   "phash": "9f7fd1f0f1c01d7f1f5ff000f005687f5f00f701c1f7c01f0d701fe06450cc5c",
+   "reason": "no alcohol bottle present"
+  },
+  "5B8D0844-35B7-4396-826D-E28665D0D632": {
+   "status": "posted",
+   "phash": "c6b4682693f7c49c3721616fc98a0fd670751b81c6df3c12e1b4390dc7691e6b",
+   "ig_media_id": "18343997926273606",
+   "kind": "sake",
+   "name": "Abe Blue Label"
   }
  },
  "token_refreshed_at": 1794502727,
