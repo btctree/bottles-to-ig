@@ -3845,6 +3845,36 @@
    "ig_media_id": "18343997926273606",
    "kind": "sake",
    "name": "Abe Blue Label"
+  },
+  "4ED036CD-EDF3-4945-A61E-F2DFF530591B": {
+   "status": "skipped_already_on_ig",
+   "phash": "a3d44954db0a86db3682a5a4cc292fcbf9371a44e27d3c93c0d33e36e320bc6f",
+   "match": "17921488484586052",
+   "distance": 56
+  },
+  "AEAD2FB3-47F5-45DC-BC02-B9B638F49A97": {
+   "status": "disqualified",
+   "phash": "fea492e550ef95baa350b1d09369c5e61e02c5c2906fc793b0b54f1ab1ed4e13",
+   "reason": "back label showing ingredients and legal info"
+  },
+  "FA4326D8-BD0A-4ACA-B6C6-D32BCDB5235E": {
+   "status": "skipped_already_on_ig",
+   "phash": "a53fc10ddf381a53e2da4ffe73000e7df8e11ba49025b798e4932ce6ef780901",
+   "match": "18173267551276489",
+   "distance": 4
+  },
+  "53D176EC-D343-4FB5-ADCC-32ED3DC4E971": {
+   "status": "skipped_same_shot",
+   "phash": "bbc7e50944119cdec43c90ec316369c9348565be96b5674e9e17c64a99d325bc",
+   "match": "1508168C-2A4A-43D8-AC79-0CB3A663437B",
+   "distance": 0
+  },
+  "B9C2482B-C021-4FAE-A913-4F2BB2070FF6": {
+   "status": "posted",
+   "phash": "cdfd013d731a8792d83e3f6463cd1e38cb3631873cf8c70c30e18c7a6f1260ce",
+   "ig_media_id": "18223092976354396",
+   "kind": "wine",
+   "name": "Château d'Yquem 1999"
   }
  },
  "token_refreshed_at": 1794502727,
