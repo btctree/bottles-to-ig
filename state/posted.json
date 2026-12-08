@@ -3875,6 +3875,75 @@
    "ig_media_id": "18223092976354396",
    "kind": "wine",
    "name": "Château d'Yquem 1999"
+  },
+  "18645808-C174-4366-A757-D84688D8EBF8": {
+   "status": "disqualified",
+   "phash": "cc1734e636f96b19c18dab963b2450783a5f8383b5806cbe52fd0c4d1f221e77",
+   "reason": "no hand holding the bottle"
+  },
+  "6FB63B89-A506-4AA9-A153-129A01EC395B": {
+   "status": "disqualified",
+   "phash": "ba55d42c15437ded1812405f75e8878ad3af187a6a0f38a9a0b8e3879eeb6a2d",
+   "reason": "The main subject is a ceramic cup, not an alcohol bottle."
+  },
+  "CE0DC191-500D-4DEC-A19B-C00918925A42": {
+   "status": "disqualified",
+   "phash": "d2ec53efdb2bc10b0d138af9adb9d0b324967578f3e9a22504b1dd97c9401368",
+   "reason": "no hand is holding the bottle; the bottle is standing on a table"
+  },
+  "A1F977B6-57B9-4201-9ACF-B96E1F22C1CF": {
+   "status": "disqualified",
+   "phash": "f85eaf5793a5c5adc77aa034d7e130accb4276b8281138d6290d567f2621b953",
+   "reason": "The subject is a box rather than a bottle, and it is not being held by a hand."
+  },
+  "C276A1EC-C2B1-45C6-8F96-6F77A97782C6": {
+   "status": "disqualified",
+   "phash": "d32e334e6c4983db3584872d96b09b0bb4f0cd3330e36c863339b59b93e4c673",
+   "reason": "tilt 4 deg, need ~45"
+  },
+  "4A09310C-1D88-40BF-8A5F-129749A4A59E": {
+   "status": "skipped_same_shot",
+   "phash": "efe5e8851afad3929c2f2dade561355e89589942225e26d032744f3f4989583b",
+   "match": "A71D3E35-2130-48BD-8E91-436EA4AECE1C",
+   "distance": 0
+  },
+  "B1A87B60-420A-489A-B60B-7C806FF52046": {
+   "status": "skipped_same_shot",
+   "phash": "e72d91f01a52e1f01a49c31e35e1e61e37e16d1cc6e9256c4ed4b569da94b169",
+   "match": "3EFAB12A-4651-430E-9CD0-3326545FAE32",
+   "distance": 0
+  },
+  "E389DF10-665E-4B91-A6C2-57EF350436FF": {
+   "status": "disqualified",
+   "phash": "d3d6c49583800e30e43cae7987ceb9f8f34e9bc107d8c637f09d9381cec4f0d8",
+   "reason": "no hand is holding the bottle"
+  },
+  "A97D0A69-9797-4007-A7D8-4104E85955D9": {
+   "status": "disqualified",
+   "phash": "dfcb768884b1497c3bca3780cb64d03b2cdb4304d4e92f6a7086d6594b46b4bf",
+   "reason": "the bottle is standing on the floor and is not being held by a hand"
+  },
+  "A81ECCEF-DD35-439E-B781-E704D72ABE34": {
+   "status": "disqualified",
+   "phash": "a369ddbb9b80b26dc09364ca6e6c27905b30992f964fc4b3634d6dd662963278",
+   "reason": "no alcohol bottle is present in the image"
+  },
+  "BCDD9119-EBC1-4EA7-A093-3288FBB0D6FF": {
+   "status": "disqualified",
+   "phash": "a80fc17e97f01e019d2e6ec7359e687826e3e9320d87d34d1c5d9c32329ee4c9",
+   "reason": "no alcohol bottle present in the image"
+  },
+  "1CC4C008-93C7-409A-8392-700278788CDD": {
+   "status": "disqualified",
+   "phash": "b6a8742f285ff07a7a56c0f4b568c3b12da51f0a75ad1b4af0f05b42c3d0cb29",
+   "reason": "back label"
+  },
+  "D0047E5A-B116-4069-9D69-CEED9D764323": {
+   "status": "posted",
+   "phash": "a3ea9dcadf50a2753c8fcdb071671fc8c0732786b8e49c19631a3866ce91e398",
+   "ig_media_id": "18131135410987668",
+   "kind": "sake",
+   "name": "Noguchi Naohiko Sake Institute Yamahai Miyamanishiki 2018 70th Anniversary"
   }
  },
  "token_refreshed_at": 1794502727,
