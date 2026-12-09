@@ -3944,6 +3944,48 @@
    "ig_media_id": "18131135410987668",
    "kind": "sake",
    "name": "Noguchi Naohiko Sake Institute Yamahai Miyamanishiki 2018 70th Anniversary"
+  },
+  "DA3872F9-160C-4B53-8E72-AED885E04DC3": {
+   "status": "disqualified",
+   "phash": "dcc6e34578b19ca8234d4cb3b218cb3c36466ed08dbdb269dac7259ecd2132c7",
+   "reason": "no alcohol bottle is present in the image, and no hand is holding a bottle"
+  },
+  "3BB40423-5E58-4614-A72A-168A178035DC": {
+   "status": "disqualified",
+   "phash": "f94562c5c2e1aee3c2624b72acbaca1ada4fa26722fbeef8cbb810bb16116612",
+   "reason": "no hand is holding the bottle; it is standing on a table"
+  },
+  "B4AF3DB7-39BF-4944-AD28-BE2D0B73BB2C": {
+   "status": "disqualified",
+   "phash": "ceeaec588555578e6c7269278bcc98d47160d70f54f02b0fc3582ca467bedb03",
+   "reason": "The bottle is standing on the table rather than being held by a hand, and it is not the clear main subject of the photograph."
+  },
+  "69F30168-2B5C-4ED5-8F87-E5236EBDEA25": {
+   "status": "disqualified",
+   "phash": "ac39c6c6864e8e69f8e2996db1846d9e66f8993399cb69256796369992496926",
+   "reason": "tilt 3 deg, need ~45"
+  },
+  "B1F17F20-D91E-4A8E-B6E1-BB7D1C1C4CE6": {
+   "status": "disqualified",
+   "phash": "870e73127cf0879d33f0ce0d73899e5cc63438738c786bc39a7965c798693386",
+   "reason": "the visible label is the back label containing technical details, alcohol percentage, and legal information rather than the main front brand label"
+  },
+  "7CE40ED0-14D5-49FA-85CB-9C9150E729F2": {
+   "status": "disqualified",
+   "phash": "f3d3ce73b61c9db2081963d9c9f41c25cfbb221899e2a365324c4b3e3607c9b8",
+   "reason": "no hand holding the bottle"
+  },
+  "173FC99C-09A4-439C-A30B-AD32A6BA70B5": {
+   "status": "disqualified",
+   "phash": "edb67a719e7803cc762304cfd2782c8c5b533c9fc12c65ad88cf3736c0cc38b1",
+   "reason": "multiple bottles are present and they are not being held by a hand"
+  },
+  "289923FF-EB53-4F16-899E-C7ED63B68C81": {
+   "status": "posted",
+   "phash": "eba3c29b9ba134e464ff1f02c0dc1e9773e0a43d8cc9e19a1b36e3e01c4dc1c7",
+   "ig_media_id": "18133093294894876",
+   "kind": "sake",
+   "name": "Hakugakusen Dry Junmai Shinku"
   }
  },
  "token_refreshed_at": 1794502727,
