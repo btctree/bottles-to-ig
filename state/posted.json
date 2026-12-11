@@ -3986,6 +3986,45 @@
    "ig_media_id": "18133093294894876",
    "kind": "sake",
    "name": "Hakugakusen Dry Junmai Shinku"
+  },
+  "1854B287-C22E-4FB5-943A-0398F4C239B3": {
+   "status": "disqualified",
+   "phash": "d9274999c499c66d6f4e0db4649b4cd927cd0476062f3a4f036d9afddb48708a",
+   "reason": "tilt 3 deg, need ~45"
+  },
+  "BCE134E2-AAB8-4A60-B205-82B1E93A5166": {
+   "status": "skipped_already_on_ig",
+   "phash": "aaf7eb049a5dd2d936908536ed2525c9e84b3f4ac37e3c43c6f3748dc3811832",
+   "match": "17866080947905439",
+   "distance": 54
+  },
+  "9FF3025E-A18A-4781-92BB-C362447C87EC": {
+   "status": "disqualified",
+   "phash": "9df7b7114aa06bfd6d0f54ead268cb4549b3929a8ed0a63f94ec07a019cc83b2",
+   "reason": "no alcohol bottle present"
+  },
+  "3D9AA53F-E80B-4C2B-8342-6F2C1A9491CD": {
+   "status": "disqualified",
+   "phash": "f97d52be6615ada18b4a9542c7f5ce1c60aac5d29e1ec1bb7825c618c1d72847",
+   "reason": "multiple bottles are present instead of exactly one, no hand is holding a bottle, and the bottles are standing on a surface"
+  },
+  "DDF74704-EEEA-4998-872A-2692F7A57534": {
+   "status": "disqualified",
+   "phash": "893e3769f3ce401e6639e17ce6f96ca6ea854ec5588f468676932752ac52a550",
+   "reason": "multiple bottles are present and they are standing on a table rather than being held by a hand"
+  },
+  "90C45BD3-43D1-4C84-B635-345D4AB94719": {
+   "status": "skipped_same_shot",
+   "phash": "e2bfea009acf969e34a0a12f8f68e85b2b72bb44ce1d06f37087099ed6325723",
+   "match": "9214E50A-6C05-4CF2-8263-1586D8C1E974",
+   "distance": 60
+  },
+  "45FF9D11-4368-43A4-9C81-42151F8495CE": {
+   "status": "posted",
+   "phash": "b77cc912cb4c1bf3f21026dcc5b79c24616dd9c9233bca76464c3ac1d8931e9c",
+   "ig_media_id": "18220275868370098",
+   "kind": "sake",
+   "name": "Eiko Fuji Survival Junmai Daiginjo Muroka Nama Genshu"
   }
  },
  "token_refreshed_at": 1794502727,
