@@ -4025,6 +4025,65 @@
    "ig_media_id": "18220275868370098",
    "kind": "sake",
    "name": "Eiko Fuji Survival Junmai Daiginjo Muroka Nama Genshu"
+  },
+  "C9562BCC-2575-45DA-BD03-93BF0E08D591": {
+   "status": "skipped_already_on_ig",
+   "phash": "aa4bc0809e6d32dbe11219fee6492cdbd9b61b24e24d1e7bd9d2189263b67724",
+   "match": "17849300891805375",
+   "distance": 36
+  },
+  "3BBB9BBF-4F0F-473C-B8B5-FE7E6D3736A5": {
+   "status": "disqualified",
+   "phash": "da16e5e869a1d6960698c96936def1a1265af4859969271a58a6b65d59a88f75",
+   "reason": "the visible label is the back label showing ingredients, alcohol percentage, and manufacturer contact information"
+  },
+  "8AFDDFF4-8B4A-467D-9C41-04DC6BD058E9": {
+   "status": "disqualified",
+   "phash": "ac2c7a836343ec6bca94da2443fe0fc160be5f5491a6a25e292d3791fd27bc0c",
+   "reason": "multiple bottles are present and no hand is holding a bottle"
+  },
+  "BBC6753D-298C-4DC2-85BA-3C913240E23F": {
+   "status": "disqualified",
+   "phash": "c8bda30da1402df2b4b4561f4b0949f1a0e47cb0950f7f70b1d64f0ae0fbfea4",
+   "reason": "multiple items are shown instead of a single bottle, and the bottle is not being held by a hand"
+  },
+  "9EE5AFF6-F349-492A-BF97-60C75C56F791": {
+   "status": "skipped_same_shot",
+   "phash": "d369a2a6bc56dd6b64d78d1c95893a94274ce0e3cd1c0c91cb397673ce6c30cc",
+   "match": "1805B43F-928E-4269-9BBB-E14814DC07AE",
+   "distance": 0
+  },
+  "E70A2596-10C3-4B1B-AD7E-A4EE87E93D1E": {
+   "status": "disqualified",
+   "phash": "9e351e0d69421af0694a92f5658a9e37c58f98f096aed8f2972668da9a7168f2",
+   "reason": "back label"
+  },
+  "57D7491A-3DF3-4158-83DA-2CCAF8EDE127": {
+   "status": "disqualified",
+   "phash": "cc10b3d7f4bd0da8993d608b0fb0647ef177fe0e12700263f25629f48ec73d90",
+   "reason": "tilt 22 deg, need ~45"
+  },
+  "D7A9C5DB-E659-45A4-8F52-867B0738AB60": {
+   "status": "disqualified",
+   "phash": "e23850aa85430a959eae6972dce56f2ac89c636314846e7f9ab005cf9fd77c64",
+   "reason": "no hand holding the bottle"
+  },
+  "38CA6A2D-880A-4AFA-8795-FEC3C54A0CE9": {
+   "status": "disqualified",
+   "phash": "ab5b2a52d690d4852f35f222950e0bf5f4a297581fad28e697386f4d28a2d557",
+   "reason": "no alcohol bottle present; main subject is a glass"
+  },
+  "2EE2C9B2-C114-4609-98B0-5BFCF2786562": {
+   "status": "disqualified",
+   "phash": "a96ae968d2fda793c702c612e692f7a6b2b368dc59bab4803c0d396f1892786c",
+   "reason": "no hand is holding the bottle and there are multiple bottles present"
+  },
+  "6BB5F9DF-47A3-445D-880B-4F9E10661947": {
+   "status": "posted",
+   "phash": "e56ad02d9d6dc16c3b1bc6f0d0863f39e8790f43c2f81898c7e63c3dc989187a",
+   "ig_media_id": "18125087467746179",
+   "kind": "sake",
+   "name": "Kimenzan Daiginjo"
   }
  },
  "token_refreshed_at": 1794502727,
