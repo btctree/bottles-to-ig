@@ -4084,8 +4084,26 @@
    "ig_media_id": "18125087467746179",
    "kind": "sake",
    "name": "Kimenzan Daiginjo"
+  },
+  "47425C55-3FB2-4020-9600-B2085B8961B7": {
+   "status": "skipped_already_on_ig",
+   "phash": "bf58c0520916337df6c905bfcd26396c437b73424e5cccf339963187a63ea460",
+   "match": "18627316276013745",
+   "distance": 0
+  },
+  "F7ACB78E-8F67-4B45-8738-FAEE847A27D0": {
+   "status": "disqualified",
+   "phash": "bc1bb4bb69b4c9a4e4f426c0c2c2e7e562d9b64b6243934bb2d13c2f8b41e393",
+   "reason": "back label"
+  },
+  "9FB6B529-9943-4C47-87DB-297E903356F7": {
+   "status": "posted",
+   "phash": "aaf6e0481bb5316f66180defd9294ad8f3924e36e4ec1c89b1b29d2c6569a1c7",
+   "ig_media_id": "18123324805784208",
+   "kind": "sake",
+   "name": "Glorious Mt. Fuji SURVIVAL Junmai Daiginjo Muroka Nama Genshu"
   }
  },
- "token_refreshed_at": 1794502727,
+ "token_refreshed_at": 1797121520,
  "hash_bits": 256
 }
