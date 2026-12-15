@@ -4109,6 +4109,40 @@
    "ig_media_id": "18605361319071824",
    "kind": "sake",
    "name": "Sasaozen Tokubetsu Junmaishu"
+  },
+  "A80C6902-5BC0-497A-8DC9-BB39E010EB62": {
+   "status": "skipped_same_shot",
+   "phash": "fa94a0f57deb987a614b5cc6630e59c1c71f38f2c635938e8cb5658c98c3630c",
+   "match": "35A507D6-8348-4791-8E61-E239701F2637",
+   "distance": 0
+  },
+  "78B6AE42-AF6E-4A5E-B746-1CC31844D06E": {
+   "status": "disqualified",
+   "phash": "e673cf37e43386db78cd4cf85f8770789f38d705d070b4c1851b48d02c88859f",
+   "reason": "bottle is not being held by a hand"
+  },
+  "2953C27A-02CB-4A7C-BEFD-8B8F36FD2B1F": {
+   "status": "disqualified",
+   "phash": "e6776e60e377d1557f0042aac67b951909817b915d9b4828eef4642e8942efd4",
+   "reason": "no hand holding the bottle"
+  },
+  "81823784-B515-4AAA-BE4F-1C1C804D4391": {
+   "status": "disqualified",
+   "phash": "ee67b300cafe483830a543d9f718336dd13027c79c72c99ba475e62f89475986",
+   "reason": "not a photograph of a bottle"
+  },
+  "21B4C39B-D4D8-46FB-B6A0-4C8F0E399A16": {
+   "status": "skipped_already_on_ig",
+   "phash": "c73739e41ce9c01937f0f066bb1ec6f964831bbec8702723e03e2c89e6f11837",
+   "match": "17987179211054691",
+   "distance": 2
+  },
+  "F6391D6A-EBDF-4900-B8D7-43459C79D23D": {
+   "status": "posted",
+   "phash": "bb4ec018c5d71e44f33b8dfff080067fc1909927f1cc4e1160da7f3e99c0c71c",
+   "ig_media_id": "18117900101069550",
+   "kind": "other",
+   "name": "Krug 2008 Brut"
   }
  },
  "token_refreshed_at": 1797121520,
