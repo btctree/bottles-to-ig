@@ -4143,6 +4143,13 @@
    "ig_media_id": "18117900101069550",
    "kind": "other",
    "name": "Krug 2008 Brut"
+  },
+  "AF085DE8-E115-4CA8-BF33-583ACA7A28AA": {
+   "status": "posted",
+   "phash": "a94781a6b3200d3b79fb6700c87d99f76383247f9ce2d3861c1ce7f11c46c99c",
+   "ig_media_id": "18114244960915652",
+   "kind": "sake",
+   "name": "Kokuryu Ishidaya"
   }
  },
  "token_refreshed_at": 1797121520,
