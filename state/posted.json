@@ -4150,6 +4150,13 @@
    "ig_media_id": "18114244960915652",
    "kind": "sake",
    "name": "Kokuryu Ishidaya"
+  },
+  "AC3FA161-EEC1-4DE6-99CF-BCDF47C0D083": {
+   "status": "posted",
+   "phash": "ab5bc4119bd2374ae4000dffdb34524510dfe7800f2ff8eb1b8af23546e51d8c",
+   "ig_media_id": "18024991889958223",
+   "kind": "sake",
+   "name": "Echigo Ichikura Junmai Daiginjo"
   }
  },
  "token_refreshed_at": 1797121520,
