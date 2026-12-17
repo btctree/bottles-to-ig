@@ -4157,6 +4157,13 @@
    "ig_media_id": "18024991889958223",
    "kind": "sake",
    "name": "Echigo Ichikura Junmai Daiginjo"
+  },
+  "0532A4C5-FF0C-4311-B0ED-8481DC6A70BD": {
+   "status": "posted",
+   "phash": "ffede03c0e7f70c0e61f1d92c0863f6d4301b87e86c13c9e339e9c71c80663d8",
+   "ig_media_id": "18175642564472915",
+   "kind": "sake",
+   "name": "Daishichi Junmai Kimoto"
   }
  },
  "token_refreshed_at": 1797121520,
