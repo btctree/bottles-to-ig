@@ -4164,6 +4164,94 @@
    "ig_media_id": "18175642564472915",
    "kind": "sake",
    "name": "Daishichi Junmai Kimoto"
+  },
+  "7A497655-2C79-4B5F-910E-45D893EFFCFE": {
+   "status": "disqualified",
+   "phash": "bbd28bb43d211b4a3425cb6234331b2190d6ada8d2d664e5c2caef07cf7b6c2b",
+   "reason": "back label (contains ingredients, alcohol %, and legal text)"
+  },
+  "0CF7E0AD-E713-4471-9C61-713AFDA61E8D": {
+   "status": "publish_failed",
+   "phash": "bfdfc0009f6d32f9e4830dbc6b2458c9539b3616e4fd3da1e12f1a4842705ec6",
+   "error": "400 Client Error: Bad Request for url: https://graph.instagram.com/v23.0/17841445544801941/media_publish"
+  },
+  "06C4B85F-369C-4BCA-AD96-05B69610E1F0": {
+   "status": "disqualified",
+   "phash": "f70f0d2fd4d3adca70cc58f89e38f212873f0a7297377068c23526780cc713cd",
+   "reason": "no hand holding the bottle"
+  },
+  "136F4F06-4A7F-48EF-81B4-FB848C553834": {
+   "status": "disqualified",
+   "phash": "ea8245cf43ee6dc3cce3c6789dd11a91e019651f8d33b2b1b01bd352672d191b",
+   "reason": "tilt 23 deg, need ~45"
+  },
+  "C46362C8-858D-4016-8476-19299A3F50A0": {
+   "status": "disqualified",
+   "phash": "bf094b6eb64f978a786d874b3094ce63b0d8ce2592d86d2dc65338e4c363309e",
+   "reason": "back label"
+  },
+  "04C678FB-FC11-4768-90AA-56BFF83D7D93": {
+   "status": "skipped_same_bottle",
+   "phash": "adf3c07f99999700247f7981cb00d87e3bd2e3908c2face8e18b1f1fc0fc0e61",
+   "name": "Tenbi Junmai Daiginjo",
+   "match": "tenbijunmaidaiginjo",
+   "similarity": 1.0
+  },
+  "A34B33A5-569A-415D-8F62-3159161D940F": {
+   "status": "skipped_already_on_ig",
+   "phash": "ac27a8473ad0c3ac9d393d6be3480f5ef85a49d07e8f66bc30e15f8fc9e80448",
+   "match": "18015853282559183",
+   "distance": 34
+  },
+  "33404592-1326-46C9-9250-663ABAF3B475": {
+   "status": "skipped_already_on_ig",
+   "phash": "cfeed80137dac2f29c052dfde0c01e1fd1e59c350587763830634bcad85b839e",
+   "match": "17977070574080942",
+   "distance": 0
+  },
+  "F972E01C-0C67-4CC6-9CC2-52C48AD96882": {
+   "status": "disqualified",
+   "phash": "a3d5ac3588ab5c88897b9fd85029abd3720825e75b79b0865de8f20f8df6520b",
+   "reason": "no hand holding the bottle"
+  },
+  "D2D0219B-ACEB-4264-B4AE-D1A2E0F8CF64": {
+   "status": "skipped_same_shot",
+   "phash": "a097e8c09bdcb27f3682e5bcbd290c68e1db3b16c2645c7d43c158dede1a8332",
+   "match": "9850B415-00C4-45F8-AB78-B3C87A178037",
+   "distance": 60
+  },
+  "B1816215-E462-420F-A039-0BF9830E4C6F": {
+   "status": "disqualified",
+   "phash": "e586f4695e4af086dd17a618b191393eb986347a81d786a3552c1d255a75e9e3",
+   "reason": "no hand holding the bottle"
+  },
+  "074692C6-559E-4DD3-9DB7-B8745C5324AB": {
+   "status": "disqualified",
+   "phash": "c51f8fb98c04d041adfbf90150bea77c0211dd2e006cedc01eeff35e7674a11b",
+   "reason": "The visible label is the back label showing ingredients and ABV, not the main front brand label."
+  },
+  "732E881D-9909-4462-A421-3664BCAA484D": {
+   "status": "disqualified",
+   "phash": "bf053d213d05993f30969896d0ff8c13c1fe3c0fcda0365ec090b27fcdb63928",
+   "reason": "the visible label is the back label containing ingredients, alcohol percentage, and legal text"
+  },
+  "0C067801-EBE9-42DF-ABDF-7E9572003FCD": {
+   "status": "disqualified",
+   "phash": "ed4d95b21b25324cecdb3529e8b6624a9ed9648949363d8cc27b3ec4912b68db",
+   "reason": "no hand holding the bottle"
+  },
+  "FE435014-737C-41C7-88FE-F86165F6660D": {
+   "status": "skipped_already_on_ig",
+   "phash": "bbddca469b94325934c185b6a5243dc9e13b3fc2821f9e24c3ed78816fbfc028",
+   "match": "18272857786178337",
+   "distance": 2
+  },
+  "91E8F2D4-4684-44A4-9191-D0DA4AEF5DA3": {
+   "status": "posted",
+   "phash": "f7239f43eb67782a36cbca921a54c2d60ed03736e12219eeac08a5b1f0671fd8",
+   "ig_media_id": "18165372487503542",
+   "kind": "other",
+   "name": "Myoungpoom Andong Soju Premium 19.8"
   }
  },
  "token_refreshed_at": 1797121520,
