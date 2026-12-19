@@ -4252,6 +4252,38 @@
    "ig_media_id": "18165372487503542",
    "kind": "other",
    "name": "Myoungpoom Andong Soju Premium 19.8"
+  },
+  "4C2674C0-2F6D-4EC6-B9DA-98DAF1E11743": {
+   "status": "disqualified",
+   "phash": "b759ea658d66b89e3c88d9d9c82da78a9dda6889cf8800dfde0061ff0c1787e0",
+   "reason": "no hand holding the bottle"
+  },
+  "8CC325D6-7A40-4F86-A819-EA2F159FF271": {
+   "status": "disqualified",
+   "phash": "9fd5d9542b4a7f143d4231a1d03a9035dd83c2fe3d41cbd23c272f42349d992f",
+   "reason": "back label (shows ingredients/alcohol %)"
+  },
+  "BE66E264-03D7-42FD-8CDC-7AAC07EEA4E1": {
+   "status": "disqualified",
+   "phash": "cf422bda2f96c3fdf0bdd40e3fc10f28f30a9c5552ae28e18f0558f2d6383582",
+   "reason": "no hand is holding the bottle and the image shows the back label with ingredients and legal text instead of the front brand label"
+  },
+  "C7AE7EE7-E9F0-4B80-8E81-286842AC302C": {
+   "status": "disqualified",
+   "phash": "c7c0829b3c7f7dc0382c1975742c293370f10387f1c1c6cfc7d2a6ccc69fc963",
+   "reason": "back label (shows ingredients, alcohol %, barcode, and contact info)"
+  },
+  "77A20AB5-1C23-44A2-A2FE-E27DEB44E46E": {
+   "status": "disqualified",
+   "phash": "f0d8b7dfc87212cb5d8d78f901d6275ba68ff2b2c9a2b2ca0d15399026d32a0e",
+   "reason": "more than one bottle"
+  },
+  "47C38B65-5468-459C-9E80-7392D2BC410D": {
+   "status": "posted",
+   "phash": "b285c00f9a7e3388249fcda0cb66784f1fd9e2121c67e1e00f19f3674ef05c8f",
+   "ig_media_id": "18164544334508307",
+   "kind": "sake",
+   "name": "Kokuryu Ginfu 2018"
   }
  },
  "token_refreshed_at": 1797121520,
