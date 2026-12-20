@@ -4284,6 +4284,44 @@
    "ig_media_id": "18164544334508307",
    "kind": "sake",
    "name": "Kokuryu Ginfu 2018"
+  },
+  "57D907E7-A5B4-4F57-AF8C-49FC6782E867": {
+   "status": "disqualified",
+   "phash": "b0f018b0ca3c5b4b6b6b25dea49e619f20d3229d36971f089f69d61d76d2d470",
+   "reason": "the bottle is standing on a table, not being held by a hand"
+  },
+  "C5936CF2-C098-49B0-9DFC-BA7C259692FC": {
+   "status": "disqualified",
+   "phash": "b377f2329c624c9338cdc8ccf1940df9dc13f0d7678932cc8d387d028cfb3344",
+   "reason": "no hand holding the bottle"
+  },
+  "AD05A9DA-C765-4D5E-BD81-B434591952AE": {
+   "status": "disqualified",
+   "phash": "9ff0bf70fe00de0a08d7dcdfcf5698e25a8222ae94552d346508bd34425e9f26",
+   "reason": "no hand holding the bottle"
+  },
+  "B562BBC4-244C-46A5-A2BF-80EA73CB6070": {
+   "status": "disqualified",
+   "phash": "bd0bb1b6b0f46640c2d06ec9c6c37e0fc34334379b49b03ccf8f64879b2d70c6",
+   "reason": "back label"
+  },
+  "1F2DB7A3-53F3-4743-BFAC-FA50860F8B50": {
+   "status": "disqualified",
+   "phash": "bc52f03f21b4b7d0642bd0d227e9d24321fbda5937c9c84962d46d6966946d6c",
+   "reason": "back label"
+  },
+  "EDCCE161-0F0C-4302-BAF0-05A04897A783": {
+   "status": "skipped_already_on_ig",
+   "phash": "a29dea949977b24a35ab24b7ccc48f5df82219cfe216663040fb1989d2f9b217",
+   "match": "18091256321394413",
+   "distance": 0
+  },
+  "BB99E6D8-0535-484D-8933-56536AF00E17": {
+   "status": "posted",
+   "phash": "ae5583fcb2529e06c9fc3c41e60ed3731c21e58f3673d310198fc0f3a61931cf",
+   "ig_media_id": "17919883827603505",
+   "kind": "other",
+   "name": "Nikka Whisky Single Malt Miyagikyo 12 Year Old"
   }
  },
  "token_refreshed_at": 1797121520,
