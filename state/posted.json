@@ -4322,6 +4322,46 @@
    "ig_media_id": "17919883827603505",
    "kind": "other",
    "name": "Nikka Whisky Single Malt Miyagikyo 12 Year Old"
+  },
+  "B87DDB30-60CF-447D-B2DD-CF50080C10D5": {
+   "status": "disqualified",
+   "phash": "af40ed0b602d32b779534823e47c8edc9496632d398396f7617fdc82ca2d0379",
+   "reason": "back label"
+  },
+  "E4E70540-CE41-4D99-B823-94488F8C863F": {
+   "status": "skipped_same_shot",
+   "phash": "b7f5c80119fc337a648225b6cf2c3d49e1d23f14c67d1ce7598c63395a3348e2",
+   "match": "602F1668-FC3B-45D1-82FF-8CE12028C8C4",
+   "distance": 60
+  },
+  "A1BFA756-F1E1-44D9-8CCB-B4FE4AAC68AA": {
+   "status": "disqualified",
+   "phash": "a289aa00c7fa74bf3a96e473d7b62a4384e431499f88e0671f89cbf234379f18",
+   "reason": "multiple bottles are present and none are being held by a hand"
+  },
+  "7425EFA4-8F45-4D5D-AC41-1D3DAD64B5C3": {
+   "status": "disqualified",
+   "phash": "f0a4da35971beb529aa825fa6a4134eecd50835fd6a0a95a4ea5b19e2d5350ad",
+   "reason": "the subject is a box rather than a bottle, and it is not being held by a hand"
+  },
+  "29252894-D8E0-4EDE-B58E-81F86A0D00D5": {
+   "status": "skipped_already_on_ig",
+   "phash": "e5aae3619679d0180fb664257b88d0b7de94c1ff3a60635fc8981ce6a316b331",
+   "match": "17910398279477596",
+   "distance": 6
+  },
+  "2DD80E44-102B-46BE-AE09-D1C3440D221F": {
+   "status": "skipped_already_on_ig",
+   "phash": "afb4e8011a5b86d374a4352fc5a36d2ac86f33d866c7461dd9b81cc0e707b336",
+   "match": "18207060331286496",
+   "distance": 44
+  },
+  "A272F7B1-831E-4FC6-8492-E2E7B42DC8AB": {
+   "status": "posted",
+   "phash": "c721a92b9f52e0dd3f02c9ed4c0b3792f8368761e4df3d80c3761a07c0cc3ee9",
+   "ig_media_id": "18135652831829026",
+   "kind": "wine",
+   "name": "François Martenot Chablis Les Marouettes 2020"
   }
  },
  "token_refreshed_at": 1797121520,
