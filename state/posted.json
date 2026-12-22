@@ -4362,6 +4362,57 @@
    "ig_media_id": "18135652831829026",
    "kind": "wine",
    "name": "François Martenot Chablis Les Marouettes 2020"
+  },
+  "0AD0A1AE-6A62-4EE8-8284-51B6E9F3C9E0": {
+   "status": "disqualified",
+   "phash": "83870c584d30df877cbb64ab71ce338f336c2d1ea3b0c316a24772e19b65d61c",
+   "reason": "the bottle is standing on a table and is not being held by a hand"
+  },
+  "C8F3FEFB-5EF5-44ED-8333-313386C63B98": {
+   "status": "disqualified",
+   "phash": "a93a295ee98709a5df9a981682aa5d36b20f20f0776d3695c31865d2ac2d77d9",
+   "reason": "no hand holding the bottle"
+  },
+  "2EA46A8F-65B8-4F9B-A0B4-8EAD7AF683A7": {
+   "status": "disqualified",
+   "phash": "e55588049aaac6efb4813dbbf82aa704a87cca5c0e7133d73e39a5e1651e3d83",
+   "reason": "the visible label shows back-label information including ingredients (原材料名) and a barcode"
+  },
+  "50F0E854-1E47-41FF-BC67-AD5D3E86DB40": {
+   "status": "disqualified",
+   "phash": "b5f47b6f2c8f95f0e378741e1c812569c2be914b34214ad457a8aa765c0f3a8d",
+   "reason": "no hand holding the bottle"
+  },
+  "4C6329AA-506E-43ED-A730-467F6297F934": {
+   "status": "skipped_already_on_ig",
+   "phash": "bf803ffe817e80244fab9fdfd3517b52d81690dcb4c90c300c767be0180db43d",
+   "match": "18277148905202923",
+   "distance": 0
+  },
+  "81D835E1-6DFB-4C1F-8195-F48458925F95": {
+   "status": "skipped_already_on_ig",
+   "phash": "bfbbc8009acd3659f49285b6e52c2dc9f1729b66c2197e6f46e85983d3ba0418",
+   "match": "18101223700327375",
+   "distance": 2
+  },
+  "8C08999B-1335-4415-B5E6-99CAECDF3F5A": {
+   "status": "skipped_same_shot",
+   "phash": "e42492da9cd92f4970b585260af6559bac4139fac62439c261da9f2511baff57",
+   "match": "E952F140-5A9D-487E-BFEE-2230F3094127",
+   "distance": 50
+  },
+  "74665353-46DF-422A-8C42-D15A4F11DC7E": {
+   "status": "skipped_already_on_ig",
+   "phash": "8cf3cf0f10c8e5a7833e3cc0c8f35b0ae23c1cc7e6b0270cb973cedacf8330e4",
+   "match": "17854807262966928",
+   "distance": 8
+  },
+  "D5FD5018-A6DA-4694-99BD-725BA8C1B098": {
+   "status": "posted",
+   "phash": "e2aa89129b15a6e4341bcdf0c8671b1df0f8bca70729f9f81fc3e2381c7cd1c1",
+   "ig_media_id": "18480258940140370",
+   "kind": "sake",
+   "name": "Chiyotsuru Junmai Daiginjo Sen"
   }
  },
  "token_refreshed_at": 1797121520,
