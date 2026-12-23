@@ -4413,6 +4413,33 @@
    "ig_media_id": "18480258940140370",
    "kind": "sake",
    "name": "Chiyotsuru Junmai Daiginjo Sen"
+  },
+  "095DA3E4-7751-4631-9027-608575DEE539": {
+   "status": "disqualified",
+   "phash": "dabaf5aa31d7c4d0865af6e09e4223ed9b4964e0df3987931c6192496d349e4c",
+   "reason": "tilt 1 deg, need ~45"
+  },
+  "60CC21B4-6F83-43BF-9862-05C77AC1F502": {
+   "status": "disqualified",
+   "phash": "e796a1e6986f8e1f1a699bb56194e66d21988867e6619990d66b699899c66665",
+   "reason": "no hand holding the bottle"
+  },
+  "E9706A86-DFCB-4C4B-B14A-8D8DB56D9DC6": {
+   "status": "disqualified",
+   "phash": "b2df52ab9c2a6d569e352adad575228ec12e3455c9a2373ccec3313c0e8f3170",
+   "reason": "no hand is visible holding the bottle, and the label shown contains ingredients and alcohol percentage, which identifies it as a back or technical label"
+  },
+  "B6939D84-2316-41C5-BA19-B4D61C27811C": {
+   "status": "publish_failed",
+   "phash": "a6d2c1059efb3296e4a6a5eced0129ffcb001a5cf2d90ec3c19e1db0c3273e6c",
+   "error": "400 Client Error: Bad Request for url: https://graph.instagram.com/v23.0/17841445544801941/media_publish"
+  },
+  "A3835DA1-2CCF-43CF-BA5D-21EFF35D4997": {
+   "status": "posted",
+   "phash": "bd14cb6a9942327ce49f3db5c42d39c9439b5a7642d058c7989ee3393da38466",
+   "ig_media_id": "18171772390541714",
+   "kind": "sake",
+   "name": "IWA 5"
   }
  },
  "token_refreshed_at": 1797121520,
