@@ -4440,6 +4440,24 @@
    "ig_media_id": "18171772390541714",
    "kind": "sake",
    "name": "IWA 5"
+  },
+  "04292A03-80B4-4766-9302-CC1469F32FB7": {
+   "status": "disqualified",
+   "phash": "ef483c12cf2f30053c06c2783d84c37b399067792e16d36c3c1fcbcc34db9b27",
+   "reason": "back label"
+  },
+  "2B16A43B-4206-4771-BF52-70A2949533F4": {
+   "status": "skipped_same_shot",
+   "phash": "f69ac1bd9e4930d2e5af2d60e95b2dc2c30c1e7de2d13c83c19c5d304367762c",
+   "match": "B6939D84-2316-41C5-BA19-B4D61C27811C",
+   "distance": 54
+  },
+  "DC4D7F79-050B-4197-B7E9-6406AF8CB056": {
+   "status": "posted",
+   "phash": "ceca65bfb24a8390383767c0601f1f34c1e53c8fc7383872cd9e6cc9635c1b33",
+   "ig_media_id": "17955355980362491",
+   "kind": "wine",
+   "name": "Le Haut-Médoc de Lascombes 2018"
   }
  },
  "token_refreshed_at": 1797121520,
