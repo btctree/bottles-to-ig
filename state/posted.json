@@ -4458,6 +4458,34 @@
    "ig_media_id": "17955355980362491",
    "kind": "wine",
    "name": "Le Haut-Médoc de Lascombes 2018"
+  },
+  "E63A2AEA-BB21-4D1D-ADF2-D2E70A898A4D": {
+   "status": "disqualified",
+   "phash": "bb6de52d421a9cdbc0f031c561e40704f67bc651d0fb2fe419a471c8d1b3e6d4",
+   "reason": "back label"
+  },
+  "82654769-FD86-4E3E-A356-8B01BBF4D7AB": {
+   "status": "disqualified",
+   "phash": "a663a3279067d094738e4730f18b0de64f6b9ec2043c80df7d918b13e4bebb4b",
+   "reason": "the bottle is standing on a table, not being held by a hand"
+  },
+  "80AF9D96-7659-4725-B26B-30039BF7AE08": {
+   "status": "skipped_already_on_ig",
+   "phash": "a7acc8279ac9f6d224162d6dc9493b5af3d41eb5c6a778a8599a43207275968d",
+   "match": "18007978661976841",
+   "distance": 0
+  },
+  "43459A22-3DFF-4E9E-B827-0DA0D79458AD": {
+   "status": "disqualified",
+   "phash": "f3268e73dcd331cc9ccce9988e7373046cd39633486237363222cdb398cc1f99",
+   "reason": "no hand holding the bottle"
+  },
+  "E015DDDA-1075-45B9-8535-42EFDE3D15F4": {
+   "status": "posted",
+   "phash": "f4eac06f9ec0b630249f0da0cb6c924f33d8e4360e25f1d91b1bc272b6fcbd81",
+   "ig_media_id": "18190329592426307",
+   "kind": "sake",
+   "name": "Yamagata Masamune Junmai Ginjo Ai"
   }
  },
  "token_refreshed_at": 1797121520,
