@@ -4486,6 +4486,55 @@
    "ig_media_id": "18190329592426307",
    "kind": "sake",
    "name": "Yamagata Masamune Junmai Ginjo Ai"
+  },
+  "9BD9717B-46AC-4898-8B05-784C98408205": {
+   "status": "skipped_already_on_ig",
+   "phash": "afe9c82d129a92b2bc2f2569644b995fcb701917e2d6367487874cbc4cbb6702",
+   "match": "18006570803162333",
+   "distance": 40
+  },
+  "7608D1E4-8BBE-41D0-B5BE-C90D6740F643": {
+   "status": "disqualified",
+   "phash": "b726c05a6ad9169f685f92c165ca968f24ab93f2a42f9a76b4a4db5624a54b52",
+   "reason": "the visible label mainly shows legal text, alcohol percentage, and volume (back/side label)"
+  },
+  "4D81EFC1-4A88-46CC-AB19-2C79C4F92409": {
+   "status": "disqualified",
+   "phash": "a8dc80cfd6219984e7323133d841570f998c64f3138f86ce1bedf6e92509c3bf",
+   "reason": "no hand holding the bottle"
+  },
+  "B188DD98-1588-4DC4-9BF3-D5A6D18EC63D": {
+   "status": "skipped_already_on_ig",
+   "phash": "f5dbc87f98c09278b61f35b0e5a60e25e1f9190bc3c2723f4644c8cc18dbe393",
+   "match": "18031062424361479",
+   "distance": 0
+  },
+  "AF495614-71FA-466E-B39C-DC2A65F16763": {
+   "status": "disqualified",
+   "phash": "a432238f31e916d2b41edf092d8c94ef6028cd3913af29eeb9e87d20855ee537",
+   "reason": "the bottle is standing on a counter, not being held by a hand"
+  },
+  "55809EDF-286D-4749-9E28-C7D1CC3C13B6": {
+   "status": "disqualified",
+   "phash": "9ddbe9db6951c6106624b9a4ccc6662c5ab531d4863d4e6799a54f2c30ef4e38",
+   "reason": "multiple bottles are present instead of exactly one main subject, and no hand is holding a bottle"
+  },
+  "06256079-5AEB-4265-BE6C-AF30052E73CD": {
+   "status": "disqualified",
+   "phash": "a92f8b375a902ccb549c543dd7807162f56b63f1cf56700f3a9537d0928f3294",
+   "reason": "no alcohol bottle present"
+  },
+  "ABF755EB-FBF0-41DA-A39D-3560164859BB": {
+   "status": "disqualified",
+   "phash": "9eacb2762d1c70e335c2a741b6c9b2e9a3d11e9bd0425c90e1b62d3c975e2d27",
+   "reason": "not a real photograph; infographic/diagram"
+  },
+  "17EFF243-BAFA-4F09-A8CD-300FC8B797C5": {
+   "status": "posted",
+   "phash": "e6dd124e9545c4d73722316bd80a0ef4619d1b81c2efaf11e9b42d1de661933e",
+   "ig_media_id": "18660550891032436",
+   "kind": "sake",
+   "name": "Matsu no Tsukasa Raku II Junmai Daiginjo Migaki Ichivari Hachibu"
   }
  },
  "token_refreshed_at": 1797121520,
