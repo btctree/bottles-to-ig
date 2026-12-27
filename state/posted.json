@@ -4535,6 +4535,28 @@
    "ig_media_id": "18660550891032436",
    "kind": "sake",
    "name": "Matsu no Tsukasa Raku II Junmai Daiginjo Migaki Ichivari Hachibu"
+  },
+  "E76E9BD9-6773-472B-8529-28C7FBEAD780": {
+   "status": "disqualified",
+   "phash": "95ad40ff685e6a550f85f87d815e85e9f82f26a36b637e9449509fd2f404902a",
+   "reason": "no hand is holding the bottle"
+  },
+  "90EB45DD-953D-488B-B20E-55CA37AC2D8C": {
+   "status": "disqualified",
+   "phash": "f37c0b16d582a8f0b1b94dbf0996b064b1600be7d1b7b4a8a8a8cdb57d22ae35",
+   "reason": "no hand is holding the bottle and the bottle is not the clear main subject of the photograph"
+  },
+  "30905733-AB3E-452E-BCCE-971D6D62109C": {
+   "status": "disqualified",
+   "phash": "abd54a11243781ed9c0a4742ce093d128abfaff9897e6e40b15c3052fafef80f",
+   "reason": "the visible label is a back or secondary label containing mainly legal certification and descriptive text rather than the primary front brand label"
+  },
+  "F586F1E4-66EF-4DE0-9C92-4302B4C48C9D": {
+   "status": "posted",
+   "phash": "bf21c1fc9844b64ff0d90f92cc663849c34b9e7e32d0a4c7b41cc33139e3c74e",
+   "ig_media_id": "18120486338033622",
+   "kind": "sake",
+   "name": "Oze Yuki #Simple ni Kuse ga Sugoi Junmai Daiginjo Stayhome"
   }
  },
  "token_refreshed_at": 1797121520,
