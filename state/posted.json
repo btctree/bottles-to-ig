@@ -4557,6 +4557,90 @@
    "ig_media_id": "18120486338033622",
    "kind": "sake",
    "name": "Oze Yuki #Simple ni Kuse ga Sugoi Junmai Daiginjo Stayhome"
+  },
+  "11C00A27-56DE-4F42-9238-0AD3D7E30C94": {
+   "status": "disqualified",
+   "phash": "bd0c2f4cc7d4b43d9d433440dca873ad89fdf3dc2be4a2e848a2022e30dede36",
+   "reason": "no hand is holding the bottle"
+  },
+  "2A57A9C0-30A1-4BAE-BD37-D67AC33DF6AC": {
+   "status": "disqualified",
+   "phash": "bde8895ab0821d25b2030f27b21f0fa5d07f2d84d3fd3c90c16d3e92db2d2c9b",
+   "reason": "back label"
+  },
+  "3382DC46-245B-486D-8A45-741504BB7B55": {
+   "status": "publish_failed",
+   "phash": "a77fda400db495fff4003763d15b6c8946c4d3371f14d0c92cef272389383947",
+   "error": "media container HTTP 400: {\"error\":{\"message\":\"The caption was too long.\",\"type\":\"OAuthException\",\"code\":36004,\"error_subcode\":2207117,\"is_transient\":false,\"error_user_title\":\"Too many hashtags used\",\"error_user_msg\":\"The submitted caption has too many hashtags. The maximum number of hashtags permit"
+  },
+  "C67F97DD-E882-46DB-AAD9-1049C0589836": {
+   "status": "disqualified",
+   "phash": "b0f11aad83cbf4c3430f2a8c570efd9cca2c4972971cac33de2b31dc873474ca",
+   "reason": "no hand holding the bottle"
+  },
+  "4E2A84F3-4230-4F16-A779-C723A3C52F59": {
+   "status": "disqualified",
+   "phash": "bd30adf6420b94e76f1890c9ef36b87846a17959070778cd079ef8200ffcfc22",
+   "reason": "no bottle visible (only boxes), no hand holding the subject, multiple subjects"
+  },
+  "E75B2129-81CE-46BA-B3F1-B02639B960D0": {
+   "status": "disqualified",
+   "phash": "f5bcd78c1dbc5d980ddc88c80dce204f216d340ff44721ceda26c3d0487f6bf4",
+   "reason": "no alcohol bottle is present in the image; the subject is glasses of whisky on a table"
+  },
+  "1CA85BFD-407E-4D6C-A6CE-A61FEF15E8CA": {
+   "status": "disqualified",
+   "phash": "bca613bb472eedce984e1a47a4f13a39c48ca66e999b452cd51b64ad306aa58d",
+   "reason": "no hand holding the bottle"
+  },
+  "64AA1B17-5CD5-4776-A6BD-2EBCE48BBFBF": {
+   "status": "skipped_already_on_ig",
+   "phash": "eff8d80313f896c93c37e3e44e0c1873dbc61f0d64713dce891b3236678448f1",
+   "match": "18010450183801741",
+   "distance": 52
+  },
+  "AC13CBE2-B4FD-459A-9EE8-64DB6F984719": {
+   "status": "skipped_same_shot",
+   "phash": "eef5ca051bcdd2db369025bcbd298d4ba15e3b50c0570ec643b8193b43e25e66",
+   "match": "F6FCD9CD-47EE-4D63-818E-1A804117534E",
+   "distance": 0
+  },
+  "5DEEAE57-8A83-4335-A96C-3F8FA84FBD83": {
+   "status": "disqualified",
+   "phash": "f91be5c47a589e3395e14ba766e412a08626f9a968d115e2fa9388772ba37b28",
+   "reason": "the bottle is standing on a table, not being held by a hand"
+  },
+  "136C8588-3A7E-4775-8CCF-7EF0596D30F2": {
+   "status": "disqualified",
+   "phash": "f2591a58c158564d7a1df12dc35a0ad33fa534b93258d2a6d1257c4e58d752f5",
+   "reason": "The main subject of the photograph is a wine glass rather than a bottle, and the bottle in the background is not being held by a hand."
+  },
+  "347EBCC4-B36D-440A-B01F-2D2796391D9E": {
+   "status": "disqualified",
+   "phash": "9f514ad73c3f89693c371b6830b77bc592d2c7a7d2d82603cbc8380dcd26312d",
+   "reason": "back label"
+  },
+  "4ECBEDEB-A982-4E50-91BA-96786BB28B00": {
+   "status": "disqualified",
+   "phash": "f587cde5993f3249e6d93c92cce4398dc33c386087cfb0d88699f0b30636f184",
+   "reason": "tilt 24 deg, need ~45"
+  },
+  "98B6A11C-2DE1-4B6C-A09B-0905168F823A": {
+   "status": "disqualified",
+   "phash": "aaccd55c70222af1a393d5b4fee4ebe00f40128355876d03ac5728af533ed3bc",
+   "reason": "no alcohol bottle is present in the image"
+  },
+  "7F7822F8-5AEC-4909-AA3F-CB78B119C9B3": {
+   "status": "disqualified",
+   "phash": "ed27d89cc2db5a5b1dc6f05283959e60f3cc0e1ff0822d5800f1ef8fc1f02d0f",
+   "reason": "no hand holding the bottle"
+  },
+  "7A366578-F359-4A23-BBC3-027A6C6483C4": {
+   "status": "posted",
+   "phash": "f715c9ab9beab09466840db548290adbf3121676e4cf2d99e1bf1f20c0615acf",
+   "ig_media_id": "17972964303217033",
+   "kind": "sake",
+   "name": "DATE SEVEN SEASON II Episode 1 Katsuyama Style"
   }
  },
  "token_refreshed_at": 1797121520,
