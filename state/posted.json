@@ -4641,6 +4641,31 @@
    "ig_media_id": "17972964303217033",
    "kind": "sake",
    "name": "DATE SEVEN SEASON II Episode 1 Katsuyama Style"
+  },
+  "C62A9858-7CD0-481C-96F8-21EECE1B25E0": {
+   "status": "skipped_same_shot",
+   "phash": "ed2f34b034f0e1c33896c787339ec70e3394c60e399698da66869b1b66c69f1c",
+   "match": "2E008747-68AF-4D51-B5F1-1C5C46FF736E",
+   "distance": 0
+  },
+  "1EEE49E4-B2E9-42FA-9A3D-645D22FAC692": {
+   "status": "skipped_same_shot",
+   "phash": "e96b61eb3f1c86bc3630873c36f49e1665a5969066bc9e7064b39a5166969863",
+   "match": "C8DC61EF-AAE3-4396-978C-EEAB18A65BFE",
+   "distance": 0
+  },
+  "74CD1436-422B-47E5-9BE6-55B40E8F1359": {
+   "status": "skipped_already_on_ig",
+   "phash": "e72d5a1b9fe5c1b4358135fbf462876af91b1d82e2762635d8c8188772395688",
+   "match": "17970595852599231",
+   "distance": 0
+  },
+  "BD947DEB-537A-4844-B299-97B99E7C2DC2": {
+   "status": "posted",
+   "phash": "aa4bc56bdc6d120860fb6d828da4d06f3fc1e39a0e7778e0639d1e33c2e23e0d",
+   "ig_media_id": "18492361717113876",
+   "kind": "sake",
+   "name": "Tabika Omachi Junmai Ginjo"
   }
  },
  "token_refreshed_at": 1797121520,
