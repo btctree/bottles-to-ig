@@ -4666,6 +4666,77 @@
    "ig_media_id": "18492361717113876",
    "kind": "sake",
    "name": "Tabika Omachi Junmai Ginjo"
+  },
+  "4DAAA239-4F6B-4797-ABD1-784B59D42794": {
+   "status": "disqualified",
+   "phash": "eaade3c76b5cce3c63519e38ae0b94f16f02b02d6f5831c3cc3c22d29c2142df",
+   "reason": "back label"
+  },
+  "20814BDE-B364-4AFA-82C0-D34CC4EFCAF3": {
+   "status": "skipped_same_bottle",
+   "phash": "aed9ea459b05b4bf3482856b994a6b5a683612d0c6d71e84c1b53d0de6733e4e",
+   "name": "Louis Jadot Beaujolais-Quincié 2023",
+   "match": "louisjadotbeaujolaisquinci",
+   "similarity": 0.929
+  },
+  "37D20532-D230-4A66-8C87-221C80AC9888": {
+   "status": "disqualified",
+   "phash": "a7f0834cda4b7cb0d98f70b3924ec20fcb2c2cb00dc383cf37ec9b6c6c32ccc3",
+   "reason": "collage/screenshot and no hand is holding the bottle"
+  },
+  "01791785-3E14-42C3-B8A1-605977EE040B": {
+   "status": "disqualified",
+   "phash": "b2553334c930ed8b24cb9f7c74d0e883c18d1b7734fbc91362acfcc09a342dcb",
+   "reason": "no hand holding the bottle"
+  },
+  "6B19685E-BCB4-4BF8-9A25-4B625DB39018": {
+   "status": "disqualified",
+   "phash": "ad29cac325b72d2d36fbc840da5a60a10faec92472cb8d36336f6093db3861b7",
+   "reason": "back label"
+  },
+  "7B7664DE-07CA-4B01-9C16-EBFCF5EAC204": {
+   "status": "disqualified",
+   "phash": "faaeff4d854180b27abe8549983778be854a960f8af5814167aa66b27e097a2c",
+   "reason": "multiple bottles are shown instead of one main subject, no hand is holding a bottle, and no labels are visible"
+  },
+  "CDE17C29-B34F-45C6-B73A-DFBF601ADD8F": {
+   "status": "skipped_already_on_ig",
+   "phash": "eefdc2819ab632b6e6802dbfe5202c4ba95a2b40ea5f92d1b697248e4df85b03",
+   "match": "18093540647131969",
+   "distance": 0
+  },
+  "EDF5DD6B-8F3B-42CB-96EB-FFDE6926352C": {
+   "status": "disqualified",
+   "phash": "9a5b04c46dbc63482ddad6e4631b9ce4d8939976d12949c6ac9463ae3a5a679e",
+   "reason": "The visible label is the back label containing ingredients, barcode, and legal information, not the front brand label."
+  },
+  "8148B1AA-4BD7-4A5F-B064-BB1C5A5ED714": {
+   "status": "disqualified",
+   "phash": "de919da93978ca8135fada950781783c8782797583aa67d4941c87d07d2b8b57",
+   "reason": "back label showing ingredients and legal text"
+  },
+  "F8D30FDE-5934-4F97-ABBE-46C563D59151": {
+   "status": "skipped_same_shot",
+   "phash": "ebd4e85a786ae9a0615f97b061a09687d5f88e0f97dd787a8781717886a361a1",
+   "match": "C8C470CC-BC61-42DB-8AC4-BEC7FBA977DD",
+   "distance": 0
+  },
+  "98E8542A-0F4C-45A8-A347-E028F911E82D": {
+   "status": "disqualified",
+   "phash": "ffff4fbe0ffeb05183d0f040b401bd0d2d054f3f5ad252dad242d42a8524ad25",
+   "reason": "collage/screenshot"
+  },
+  "B92714D3-F03D-4AD0-8912-EAF43DE68FD7": {
+   "status": "disqualified",
+   "phash": "cac9b55d973e48836385737ccd308cc52e7c4f9876c3d53c92263c236c1cc07f",
+   "reason": "no alcohol bottle present"
+  },
+  "DB4ADABB-24C2-4B3E-A29E-A80F7282B191": {
+   "status": "posted",
+   "phash": "f5a9c042dd903f7ce36f1eeac2931cecf1ad1f21c06e3f03c0de2c7833038237",
+   "ig_media_id": "18113109850965655",
+   "kind": "other",
+   "name": "Chateau Moncontour Vouvray Brut Tête de Cuvée"
   }
  },
  "token_refreshed_at": 1797121520,
