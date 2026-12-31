@@ -4737,6 +4737,38 @@
    "ig_media_id": "18113109850965655",
    "kind": "other",
    "name": "Chateau Moncontour Vouvray Brut Tête de Cuvée"
+  },
+  "6D046EA3-0DCC-44AD-A625-DED38F7EBFCF": {
+   "status": "disqualified",
+   "phash": "f266ec402c89f2ff8ba073e9c1452dd9b47d3922e37293482fcaac153ea993a8",
+   "reason": "no bottle present (shows industrial tanks instead of a hand-held bottle)"
+  },
+  "A316A8A0-E212-4817-A28F-E5109B921BB9": {
+   "status": "disqualified",
+   "phash": "9e5f8e7ff1f7b06249c0ac30c21d39a16c78835a1c0724bcfffdd3421878c287",
+   "reason": "no hand is holding the bottle, and there are multiple bottles present in the scene"
+  },
+  "AEF95C08-67A2-4906-8EDB-192361F6F242": {
+   "status": "disqualified",
+   "phash": "e5965adb79c907243b2458e687992449da47e630c7d0f8edefcd52223150bea5",
+   "reason": "no hand holding the bottle"
+  },
+  "F2B31E63-44C2-475F-84E1-A31A5C268AAA": {
+   "status": "disqualified",
+   "phash": "d54a7a057a2d2a2f6ae5e02a2a08e1f83b9285ba9a9fc5c758dd8eab689063f5",
+   "reason": "back label"
+  },
+  "1DD1C411-35AA-4CB7-814C-82E9FBC87D94": {
+   "status": "disqualified",
+   "phash": "a83ec5c0d7c83c1f699313cf87c98af048132c7df106b7e7fe890a5f8ef09023",
+   "reason": "no alcohol bottle present"
+  },
+  "C03C86ED-525B-43BB-9690-A8A1B3A578C4": {
+   "status": "posted",
+   "phash": "a52b9c489d7fc20736c4e49ccc3003e6f8480fdbe3123ee6c0ed3799b1bb9c23",
+   "ig_media_id": "18037981343909921",
+   "kind": "sake",
+   "name": "Yamakawa Mitsuo 2021 Winter"
   }
  },
  "token_refreshed_at": 1797121520,
