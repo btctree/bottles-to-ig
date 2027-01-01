@@ -4769,6 +4769,30 @@
    "ig_media_id": "18037981343909921",
    "kind": "sake",
    "name": "Yamakawa Mitsuo 2021 Winter"
+  },
+  "4D8239CD-E3CB-4001-BFA7-2DDE23D5A21E": {
+   "status": "skipped_already_on_ig",
+   "phash": "edd838543dc5c19d1f00627ff8c08fd3e4173fb4e1a71c21c76b1e2b91ca249a",
+   "match": "17863174499699855",
+   "distance": 60
+  },
+  "1A3AA48E-014B-4F60-AA7E-5FCABFE73655": {
+   "status": "disqualified",
+   "phash": "a322af54d235de75b10a2893559d8829c77424a7db7789c8973773ca8c35b632",
+   "reason": "no hand holding the bottle"
+  },
+  "E1337D13-38A0-4ED1-9D6C-CA355BE65796": {
+   "status": "skipped_same_shot",
+   "phash": "a228d67b8fe2fd8471989839bc7b417e41bc9818b4194da71e60a7caeb8e18fc",
+   "match": "87FBA4A7-AC18-4BCF-A1A4-187BD605042E",
+   "distance": 0
+  },
+  "D9827E98-6D22-4722-82AC-2BEB94B2AD11": {
+   "status": "posted",
+   "phash": "eac7f88399cac6d8f40125bfe1200ecbe0fb73321387d69d6e6361c7391cc960",
+   "ig_media_id": "18118121687265941",
+   "kind": "sake",
+   "name": "Hiroki Junmai Daiginjo"
   }
  },
  "token_refreshed_at": 1797121520,
